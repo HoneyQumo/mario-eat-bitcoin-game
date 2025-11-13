@@ -1,0 +1,46 @@
+# Скомпилированные объектные файлы
+*.o
+*.ko
+*.obj
+*.elf
+
+# Исполняемые файлы
+*.exe
+*.out
+*.app
+
+# Библиотеки
+*.so
+*.dylib
+*.dll
+*.a
+*.lib
+/SFML/
+/SFMLTemplate/
+
+# Отладочные символы
+*.pdb
+
+# Папки сборки
+build/
+cmake-build-*/
+Debug/
+Release/
+x64/
+x86/
+
+# IDE
+.vs/
+.idea/
+*.vcxproj.user
+*.sln.user
+*.cbp
+
+# Предкомпилированные заголовки
+*.gch
+*.pch
+
+# Прочее
+*.log
+*.tmp
+
