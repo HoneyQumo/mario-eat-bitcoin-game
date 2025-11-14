@@ -30,15 +30,15 @@ namespace ApplesGame
 		uiState.gameOverText.setCharacterSize(48);
 		uiState.gameOverText.setStyle(sf::Text::Bold);
 		uiState.gameOverText.setFillColor(sf::Color::Red);
-		uiState.gameOverText.setString("GAME OVER");
+		uiState.gameOverText.setString("DRUNKED");
 		uiState.gameOverText.setOrigin(GetTextOrigin(uiState.gameOverText, { 0.5f, 0.5f }));
 	}
 
 	void UpdateUI(UIState& uiState, const struct GameState& gameState, float timeDelta)
 	{
-		uiState.scoreText.setString("Coins eaten: " + std::to_string(gameState.numEatenApples));
-		uiState.currentSpeed.setString("Speed: " + std::to_string(static_cast<int>(std::round(gameState.player.speed))));
-		uiState.playerSize.setString("Player size: " + std::to_string(static_cast<int>(std::round(gameState.player.size))));
+		uiState.scoreText.setString("Vodka drunk: " + std::to_string(gameState.numEatenApples));
+		uiState.currentSpeed.setString("Pavel speed: " + std::to_string(static_cast<int>(std::round(gameState.player.speed))));
+		uiState.playerSize.setString("Pavel size: " + std::to_string(static_cast<int>(std::round(gameState.player.size))));
 
 		uiState.isGameOverTextVisible = gameState.isGameOver;
 		sf::Color gameOverTextColor = (int)gameState.timeSinceGameOver % 2 ? sf::Color::Red : sf::Color::Yellow;

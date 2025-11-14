@@ -33,7 +33,7 @@ int main()
 	srand(seed);
 
 	// Init window
-	sf::RenderWindow window(sf::VideoMode(ApplesGame::SCREEN_WIDTH, ApplesGame::SCREEN_HEGHT), "CoinsGame");
+	sf::RenderWindow window(sf::VideoMode(ApplesGame::SCREEN_WIDTH, ApplesGame::SCREEN_HEGHT), "Try not to get too drunk, Pavel");
 
 	ApplesGame::GameState gameState;
 	InitGame(gameState);

@@ -11,9 +11,9 @@ namespace ApplesGame
         /* Загружаем ассеты из файла */
         // Init game resources (terminate if error)
         // assert(gameState.playerTexture.loadFromFile(RESOURCES_PATH + "Pacman.png"));
-        assert(gameState.playerTexture.loadFromFile(RESOURCES_PATH + "Mario.png"));
+        assert(gameState.playerTexture.loadFromFile(RESOURCES_PATH + "Pavel2.png"));
         // assert(gameState.appleTexture.loadFromFile(RESOURCES_PATH + "Apple.png"));
-        assert(gameState.appleTexture.loadFromFile(RESOURCES_PATH + "Coin.png"));
+        assert(gameState.appleTexture.loadFromFile(RESOURCES_PATH + "Vodka.png"));
         assert(gameState.font.loadFromFile(RESOURCES_PATH + "Fonts/Roboto-Regular.ttf"));
 
         /* Инициализирует интерфейс */
